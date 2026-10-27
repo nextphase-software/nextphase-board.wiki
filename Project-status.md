@@ -35,4 +35,6 @@ The broader project aims at a collaborative visual workspace. That direction doe
 
 ## Follow progress
 
+Read [How we build NextPhase Board](https://github.com/nextphase-software/nextphase-board/wiki/How-we-build-NextPhase-Board) for the implementation workflow and the public Delivery Scorecard. That page records a discrepancy between the scorecard's Done label for `0006-W2` and the draft status in the public brief records at this snapshot; the scorecard label alone does not establish full acceptance.
+
 Use the [public briefs](https://github.com/nextphase-software/nextphase-board/tree/main/docs/briefs), [issues](https://github.com/nextphase-software/nextphase-board/issues), [pull requests](https://github.com/nextphase-software/nextphase-board/pulls) and [releases](https://github.com/nextphase-software/nextphase-board/releases) for updates. This page is a dated overview; the repository's versioned records provide the detailed history.

@@ -5,6 +5,7 @@
 - [Getting started](https://github.com/nextphase-software/nextphase-board/wiki/Getting-started)
 - [Using Board](https://github.com/nextphase-software/nextphase-board/wiki/Using-Board)
 - [Project status](https://github.com/nextphase-software/nextphase-board/wiki/Project-status)
+- [How we build NextPhase Board](https://github.com/nextphase-software/nextphase-board/wiki/How-we-build-NextPhase-Board)
 - [Contributing](https://github.com/nextphase-software/nextphase-board/wiki/Contributing)
 - [Technical documentation](https://github.com/nextphase-software/nextphase-board/wiki/Technical-documentation)
 

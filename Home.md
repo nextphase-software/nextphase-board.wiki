@@ -14,6 +14,7 @@ Put sticky notes, text, shapes and connections on a canvas, then organize relate
 | Run Board on your computer | [Getting started](https://github.com/nextphase-software/nextphase-board/wiki/Getting-started) |
 | Learn the canvas and editing controls | [Using Board](https://github.com/nextphase-software/nextphase-board/wiki/Using-Board) |
 | See what exists and what is still planned | [Project status](https://github.com/nextphase-software/nextphase-board/wiki/Project-status) |
+| Understand the implementation process and delivery measurements | [How we build NextPhase Board](https://github.com/nextphase-software/nextphase-board/wiki/How-we-build-NextPhase-Board) |
 | Report a problem or contribute | [Contributing](https://github.com/nextphase-software/nextphase-board/wiki/Contributing) |
 | Find requirements and architecture contracts | [Technical documentation](https://github.com/nextphase-software/nextphase-board/wiki/Technical-documentation) |
 
