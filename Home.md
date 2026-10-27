@@ -7,6 +7,12 @@ Put sticky notes, text, shapes and connections on a canvas, then organize relate
 
 **Early development preview.** There are no releases yet. Use disposable content: browser storage is not a backup, and export and import are not available in the current build.
 
+## Delivery Scorecard
+
+**[Open the interactive Delivery Scorecard dashboard](https://claude.ai/artifact/8LzhXa9WEb2iHracLxZRuS)**
+
+Explore implementation time, estimated cost, review results and quality evidence. Read [How we build NextPhase Board](https://github.com/nextphase-software/nextphase-board/wiki/How-we-build-NextPhase-Board) for the workflow, measurement definitions and evidence limitations.
+
 ## Start here
 
 | You want to… | Read |

@@ -2,6 +2,7 @@
 **NextPhase Board**
 
 - [Home](https://github.com/nextphase-software/nextphase-board/wiki)
+- **[Delivery Scorecard dashboard](https://claude.ai/artifact/8LzhXa9WEb2iHracLxZRuS)**
 - [Getting started](https://github.com/nextphase-software/nextphase-board/wiki/Getting-started)
 - [Using Board](https://github.com/nextphase-software/nextphase-board/wiki/Using-Board)
 - [Project status](https://github.com/nextphase-software/nextphase-board/wiki/Project-status)
