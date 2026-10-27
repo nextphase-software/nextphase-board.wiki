@@ -1,0 +1,12 @@
+SPDX-License-Identifier: Apache-2.0
+Asset: delivery-scorecard-cta.png
+Created: 2026-10-27
+Purpose: clickable illustration for the public NextPhase Board wiki.
+Generation: built-in OpenAI image generation tool; no reference images.
+Provenance: project-authored prompt below; no third-party artwork supplied.
+The illustration contains no measured results and is not a dashboard screenshot.
+The PNG is committed at its original generated dimensions (2172 x 724).
+No application dependency, font file or other asset is needed to display it.
+
+Generation prompt:
+Create a polished wide editorial call-to-action graphic for the public GitHub wiki of NextPhase Board. Use case: productivity-visual. Asset type: clickable wiki dashboard banner. It should invite a reader to explore the real interactive Delivery Scorecard. Landscape 3:1 composition suitable for approximately 1200 by 400 display, high resolution, all content safely inside generous margins. Deep charcoal green background, mint green and warm cream accents, restrained product-design aesthetic. Left half: small uppercase 'NEXTPHASE BOARD', large crisp cream headline 'How does an AI-assisted build unfold?', below it three clear pill labels 'Time', 'Cost', 'Quality', and a highly visible mint button reading 'Explore the scorecard' with a right arrow. Right half: a beautiful conceptual arrangement of three abstract dashboard panels using small colored rectangles, dot patterns and flowing stage connections, with a crisp cursor pointer implying exploration. The panels must be clearly abstract editorial artwork, with NO numbers, NO percentages, NO prices, NO plotted quantitative axes, NO fake performance results, NO logos for vendors, and NO tiny illegible pseudo-text. Exact text limited to the five phrases above plus labels. No additional wording. Prioritize readable typography and a strong, inviting call to action at reduced wiki width. Opaque background.

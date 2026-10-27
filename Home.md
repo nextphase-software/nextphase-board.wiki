@@ -9,9 +9,13 @@ Put sticky notes, text, shapes and connections on a canvas, then organize relate
 
 ## Delivery Scorecard
 
-**[Open the interactive Delivery Scorecard dashboard](https://claude.ai/artifact/8LzhXa9WEb2iHracLxZRuS)**
+[![How does an AI-assisted build unfold? Explore time, cost and quality in the interactive Delivery Scorecard.](https://raw.githubusercontent.com/wiki/nextphase-software/nextphase-board/assets/delivery-scorecard-cta.png)](https://claude.ai/artifact/8LzhXa9WEb2iHracLxZRuS)
 
-Explore implementation time, estimated cost, review results and quality evidence. Read [How we build NextPhase Board](https://github.com/nextphase-software/nextphase-board/wiki/How-we-build-NextPhase-Board) for the workflow, measurement definitions and evidence limitations.
+**[Explore the interactive Delivery Scorecard →](https://claude.ai/artifact/8LzhXa9WEb2iHracLxZRuS)**
+
+Follow a story from planning through review. Compare implementation time, estimated cost and recorded findings across features, or select a story to explore its details.
+
+*Illustrative preview. Click the image to explore the recorded data.* Read [How we build NextPhase Board](https://github.com/nextphase-software/nextphase-board/wiki/How-we-build-NextPhase-Board) for the workflow, measurement definitions and evidence limitations.
 
 ## Start here
 
